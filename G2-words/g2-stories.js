@@ -1,5 +1,5 @@
 // 若谷英文 G2 · 例句与短文
-// 用词严格对应学校 Cycle 3 至 Cycle 11 原件
+// 用词严格对应学校 Cycle 3 至 Cycle 12 原件
 
 window.RUOGU_G2_STORIES = [
   {
@@ -66,6 +66,19 @@ window.RUOGU_G2_STORIES = [
       "'I can see every star with one eye,' says Dad. 'You put your heart into this! Let's draw again on Wednesday.'"
     ],
     wordsUsed: ["monday", "february", "cowboy", "daughter", "enjoyed", "breakfast", "outside", "boiling", "noisy", "drawing", "mushroom", "thousand", "eye", "heart", "wednesday"]
+  },
+  {
+    id: "story-cycle12-winter-play",
+    title: "The Apple Tree Play",
+    subtitle: "苹果树小剧场 · Cycle 12",
+    level: "G2 Cycle 12",
+    paragraphs: [
+      "Mia and Ben write a play about a tree that grows apples.",
+      "During rehearsal, Mia hurts her knee. 'I know my lines,' she says. 'If I am wrong, hold up your thumb.'",
+      "Ben can climb a ladder to pick the apples. The music sounds cheerful, and everyone claps when Mia reaches the basket and passes it to Ben.",
+      "Ben plays the farmer. When the audience asks how the tree grows, Mia has the answer."
+    ],
+    wordsUsed: ["write", "about", "grows", "apples", "knee", "know", "wrong", "thumb", "climb", "sounds", "reaches", "passes", "plays", "answer"]
   }
 ];
 
@@ -201,5 +214,19 @@ window.RUOGU_G2_SENTENCES = {
   "enjoyed": "We enjoyed the story together.",
   "noisy": "The noisy drum woke the baby.",
   "drawing": "She is drawing a red flower.",
-  "daughter": "Their daughter likes to read."
+  "daughter": "Their daughter likes to read.",
+  "know": "I know how to spell this word.",
+  "knee": "She bent her knee to tie her shoe.",
+  "write": "We write our names at the top of the page.",
+  "wrong": "It is okay to be wrong while you are learning.",
+  "climb": "The children climb the hill together.",
+  "thumb": "He raised his thumb to show he was ready.",
+  "sounds": "This song sounds happy.",
+  "apples": "The basket is full of red apples.",
+  "grows": "Our class plant grows a little every day.",
+  "plays": "Ruogu plays football after school.",
+  "reaches": "She reaches for the book on the shelf.",
+  "passes": "He passes the ball to his teammate.",
+  "about": "We read a book about the wind.",
+  "answer": "Please write the answer in your notebook."
 };

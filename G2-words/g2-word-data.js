@@ -103,10 +103,23 @@ window.RUOGU_G2_CYCLES = [
     schoolYear: "2026-2027",
     period: "25 November to 2 December",
     testDate: null,
-    status: "current",
+    status: "review",
     groupIds: [
       "cycle11-2026-spelling-words",
       "cycle11-2026-review-words"
+    ]
+  },
+  {
+    id: "cycle12-2026-official",
+    label: "Cycle 12",
+    title: "Spelling + Heart Words",
+    schoolYear: "2026-2027",
+    period: "3 to 10 December",
+    testDate: null,
+    status: "current",
+    groupIds: [
+      "cycle12-2026-spelling-words",
+      "cycle12-2026-heart-words"
     ]
   }
 ];
@@ -322,6 +335,29 @@ window.RUOGU_G2_WORD_GROUPS = [
     date: "2026-11-25/12-02",
     subject: "Words Review",
     words: ["eye", "heart", "February", "Monday", "Wednesday"],
+  },
+  {
+    id: "cycle12-2026-spelling-words",
+    title: "Cycle 12 · Spelling Words",
+    track: "core",
+    source: "../G2词表原件/Cycle 12 Spelling.jpg",
+    cycle: "cycle12-2026-official",
+    date: "2026-12-03/10",
+    subject: "Spelling Words",
+    words: [
+      "know", "knee", "write", "wrong", "climb", "thumb",
+      "sounds", "apples", "grows", "plays", "reaches", "passes"
+    ],
+  },
+  {
+    id: "cycle12-2026-heart-words",
+    title: "Cycle 12 · Heart Words",
+    track: "core",
+    source: "../G2词表原件/Cycle 12 Spelling.jpg",
+    cycle: "cycle12-2026-official",
+    date: "2026-12-03/10",
+    subject: "Heart Words",
+    words: ["about", "answer"],
   },
 ];
 
